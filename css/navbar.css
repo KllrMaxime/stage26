@@ -11,16 +11,16 @@
     align-items: center;
 }
 
-.navbar .title{
-    color: purple;
-    text-decoration: none;
-    font-size: 2.5em;
-    font-weight: bold;
+.logo {
+    width: 100%;     
+    max-width: 250px; 
+    height: auto; 
 }
+
 .navbar .nav_links ul li a{
-    color: purple;
+    color: #6b1d24;
     text-decoration: none;
-    font-size: 1.5em;
+    font-size: 1.8em;
 }
 
 .navbar .nav_links ul {
