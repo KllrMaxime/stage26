@@ -73,10 +73,9 @@
 
     .section-label {
       font-family: var(--sans);
-      font-size: 0.72rem;
+      font-size: 0.80rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      opacity: 0.45;
       margin-bottom: 50px;
     }
 
@@ -120,6 +119,7 @@
       letter-spacing: 0.15em;
       text-transform: uppercase;
       opacity: 0.5;
+      margin-top: 20px;
       margin-bottom: 24px;
     }
     .soin-desc {

@@ -20,7 +20,6 @@
                     <li><a href="ateliers.html">Ateliers</a></li>
                     <li><a href="equipe.html">A propos</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="reserver.html">Reserver</a></li>
                 </ul>
             </div>
             <img src="img/Icônes Menu Burger.png" class="menu-hamburger" alt="menu">
@@ -121,7 +120,7 @@ ralentir, se rencontrer autrement
   <div class="safe-content">
     
     <div class="safe-image-side">
-      <img src="img/LIEU/GLIM_1.jpg" alt="Ambiance du salon Kôkun" class="safe-img">
+      <img src="img/A PROPOS/2.png" alt="Ambiance du salon Kôkun" class="safe-img">
     </div>
 
     <div class="safe-text-side">
@@ -175,7 +174,7 @@ ralentir, se rencontrer autrement
 
         </div>
         <div class="target-image">
-          <img src="img/ATELIERS/img1.JPG" alt="">
+          <img src="img/A PROPOS/6.png" alt="">
       </div>
 
     </div>
@@ -230,6 +229,13 @@ ralentir, se rencontrer autrement
       container.addEventListener("mouseleave", startAutoPlay);
 
       startAutoPlay();
+
+      const menuHamburger= document.querySelector(".menu-hamburger");
+      const navLinks = document.querySelector(".nav_links");
+
+      menuHamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("mobile-menu");
+      });
     });
     </script>
 </body>

@@ -20,7 +20,6 @@
               <li><a href="ateliers.html">Ateliers</a></li>
               <li><a href="equipe.html">A propos</a></li>
               <li><a href="contact.html">Contact</a></li>
-              <li><a href="reserver.html">Reserver</a></li>
               </ul>
         </div>
       <img src="img/Icônes Menu Burger.png" class="menu-hamburger" alt="menu">
@@ -29,7 +28,7 @@
 <!-- EN-TÊTE -->
 <header class="page-header">
   <div class="page-header-left">
-    <p class="page-eyebrow">Ateliers & journées</p>
+    <p class="page-eyebrow", style="font-size: 0.90rem;">Ateliers & journées</p>
     <h1 class="page-title">Des expériences collectives et sur mesure.</em></h1>
   </div>
   <div class="page-header-right">
@@ -41,7 +40,7 @@
 
 <!-- JOURNÉES RÉVÉLATION DE SOI -->
 <section class="journees-section">
-  <p class="section-label">Mise en valeur & révélation de soi</p>
+  <p class="section-label", style="font-size: 1rem;">Mise en valeur & révélation de soi</p>
 
   <div class="journees-hero">
     <img src="img/PHOTO-THÉRAPIE/PTH_3.JPG" alt="Journée Révélation de Soi" class="journees-img">
@@ -145,7 +144,7 @@
 <!-- CTA FINAL -->
 <div class="cta-banner">
   <h2>Vous ne savez pas par où commencer ?</h2>
-  <p>Contactez-nous — nous vous orienterons vers l'expérience la plus adaptée à votre moment.</p>
+  <p>Contactez-nous — nous vous orienterons vers l'expérience la plus adaptée à vos besoins.</p>
   <div class="cta-btns">
     <a href="contact.html" class="btn-primary">Nous contacter &rarr;</a>
     <a href="experiences.html" class="btn-secondary">Voir les soins individuels &rarr;</a>
@@ -155,6 +154,15 @@
 <footer>
   © KÔKUN · Strasbourg · Tous droits réservés
 </footer>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuHamburger= document.querySelector(".menu-hamburger");
+      const navLinks = document.querySelector(".nav_links");
 
+      menuHamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("mobile-menu");
+      });
+    });
+</script>
 </body>
 </html>

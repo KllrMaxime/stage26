@@ -20,7 +20,6 @@
               <li><a href="ateliers.html">Ateliers</a></li>
               <li><a href="equipe.html">A propos</a></li>
               <li><a href="contact.html">Contact</a></li>
-              <li><a href="reserver.html">Reserver</a></li>
               </ul>
         </div>
       <img src="img/Icônes Menu Burger.png" class="menu-hamburger" alt="menu">
@@ -75,10 +74,10 @@
       </div>
     </div>
     <div class="asso-person">
-      <img src="img/JOURNEE_REVELATION/Géraldine_2.jpg" alt="Géraldine Ruatti" class="asso-person-img">
+      <img src="img/A PROPOS/image.png" alt="Géraldine Ruatti" class="asso-person-img">
       <div class="asso-person-info">
         <h3>Géraldine Ruatti</h3>
-        <p class="role">Co-fondatrice, responsable Île-de-France</p>
+        <p class="role">Co-fondatrice, Coordinatrice Île-de-France</p>
         <p>Co-fondatrice d'À Corps de Soi, Géraldine développe les actions de l'association en Île-de-France et porte une vision inclusive et bienveillante du soin et de l'image.</p>
       </div>
     </div>
@@ -88,7 +87,7 @@
 <div class="genese-section">
   <div class="genese-inner">
     <div class="genese-text">
-      <span class="section-label">La naissance de KÔKUN</span>
+      <span class="section-label", style="color: grey;">La naissance de KÔKUN</span>
       <h2>Né du mot<br>« cocon »</h2>
       <p>KÔKUN est né de l'image d'un cocon — un espace doux et protecteur où l'on peut ralentir, respirer, et se reconnecter à soi.</p>
       <p>Un lieu symbolique de transformation, où l'on change progressivement de regard sur son corps, son image et son histoire. Pas du jour au lendemain — avec le temps, avec douceur.</p>
@@ -104,7 +103,7 @@
 <!-- VALEURS -->
 <div class="valeurs-section">
   <div class="valeurs-inner">
-    <span class="section-label" style="color:rgba(255,255,255,0.45); display:block; margin-bottom:20px;">Nos valeurs</span>
+    <span class="section-label", style="color: white;">Nos valeurs</span>
     <h2>Une approche profondément humaine du corps et de l'image</h2>
     <div class="valeurs-grid">
       <div class="valeur-item">
@@ -129,11 +128,19 @@
   <p>Venez découvrir l'espace KÔKUN chez GLIM, à Strasbourg.</p>
   <div class="cta-btns">
     <a href="contact.html" class="btn-primary">Nous contacter &rarr;</a>
-    <a href="lieu.html" class="btn-secondary">Voir le lieu &rarr;</a>
   </div>
 </div>
 
 <footer>© KÔKUN · Strasbourg · Tous droits réservés</footer>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuHamburger= document.querySelector(".menu-hamburger");
+      const navLinks = document.querySelector(".nav_links");
 
+      menuHamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("mobile-menu");
+      });
+    });
+</script>
 </body>
 </html>

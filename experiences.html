@@ -20,7 +20,6 @@
               <li><a href="ateliers.html">Ateliers</a></li>
               <li><a href="equipe.html">A propos</a></li>
               <li><a href="contact.html">Contact</a></li>
-              <li><a href="reserver.html">Reserver</a></li>
               </ul>
         </div>
       <img src="img/Icônes Menu Burger.png" class="menu-hamburger" alt="menu">
@@ -149,7 +148,7 @@
   </div>
 
   <div class="photo-visual">
-    <img src="img/PHOTO-THÉRAPIE/PTH_5.JPG" alt="Séance photo-thérapie KÔKUN" class="photo-img-main">
+    <img src="img/A PROPOS/7.png" alt="Séance photo-thérapie KÔKUN" class="photo-img-main">
     <p class="photo-img-caption">« Une invitation à se rencontrer autrement. »</p>
   </div>
 
@@ -168,6 +167,16 @@
 <footer>
   © KÔKUN · Strasbourg · Tous droits réservés
 </footer>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuHamburger= document.querySelector(".menu-hamburger");
+      const navLinks = document.querySelector(".nav_links");
+
+      menuHamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("mobile-menu");
+      });
+    });
+</script>
 
 </body>
 </html>
